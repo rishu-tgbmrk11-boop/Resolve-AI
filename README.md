@@ -1,5 +1,7 @@
 # Resolve AI 🎧
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://resolve-ai-customer-service.streamlit.app/)
+
 A tool-calling customer support agent for an e-commerce store. It answers questions about policies, products and orders by **looking them up with tools instead of guessing**, and it can work through a support email inbox and reply to customers.
 
 ## Tools
